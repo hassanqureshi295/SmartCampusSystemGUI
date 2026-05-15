@@ -1,0 +1,32 @@
+package service;
+
+/**
+ * Fine-grained permissions for role-based access control.
+ * Checked at action time — UI visibility alone is not sufficient.
+ */
+public enum Permission {
+
+    ADMIN_OVERVIEW,
+    ADMIN_STUDENT_CRUD,
+    ADMIN_TEACHER_MANAGE,
+    ADMIN_COURSE_FULL,
+    ADMIN_CLASSROOM,
+    ADMIN_FACILITY,
+    ADMIN_TRANSPORT,
+    ADMIN_SECURITY_EMERGENCY,
+    ADMIN_ANALYTICS_REPORT,
+    ADMIN_SYSTEM_CONTROLS,
+    ADMIN_TIMETABLE_ADVANCED,
+
+    TEACHER_VIEW_ASSIGNED_COURSES,
+    TEACHER_WORKSPACE,
+    TEACHER_NOTIFY_STUDENTS,
+    TEACHER_VIEW_CONFLICTS,
+
+    VIEW_CAMPUS_MAP,
+
+    STUDENT_TIMETABLE,
+    STUDENT_PORTAL,
+    STUDENT_REPORTS_BASIC,
+    STUDENT_REPORT_ISSUE
+}
